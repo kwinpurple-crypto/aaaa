@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: drawing-with-win
+    runtime: node
+    buildCommand: npm install && npm run build --workspace client
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20
